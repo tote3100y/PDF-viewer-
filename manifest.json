@@ -1,0 +1,30 @@
+{
+  "name": "가로 PDF 뷰어",
+  "short_name": "PDF 뷰어",
+  "description": "오프라인에서 PDF를 가로로 넘겨보는 뷰어 (PWA)",
+  "id": "/",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#1e1f26",
+  "theme_color": "#1e1f26",
+  "lang": "ko",
+  "dir": "auto",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

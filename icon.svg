@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6f9bff"/>
+      <stop offset="100%" stop-color="#3a63c9"/>
+    </linearGradient>
+  </defs>
+  <!-- 배경 (꽉 참 - maskable safe) -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- 문서 그림자 -->
+  <rect x="152" y="142" width="216" height="260" rx="22" fill="#0a1a4a" opacity="0.22"/>
+  <!-- 문서 본체 -->
+  <rect x="146" y="132" width="220" height="264" rx="22" fill="#ffffff"/>
+  <!-- 접힌 우상단 코너 -->
+  <path d="M322,132 L366,132 L366,176 Z" fill="#dbe4fb"/>
+  <!-- PDF 텍스트 -->
+  <text x="256" y="264" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="800"
+        fill="#3a63c9" text-anchor="middle">PDF</text>
+  <!-- 텍스트 라인들 -->
+  <rect x="188" y="300" width="136" height="12" rx="6" fill="#9fb6ef"/>
+  <rect x="206" y="324" width="100" height="12" rx="6" fill="#bccbf4"/>
+  <rect x="188" y="348" width="120" height="12" rx="6" fill="#bccbf4"/>
+  <!-- 좌우 화살표 (가로 넘기기 컨셉) -->
+  <g fill="#ffffff" opacity="0.92">
+    <path d="M96 256 L70 256 L92 228 L86 228 L60 256 L86 284 L92 284 Z"/>
+    <path d="M416 256 L442 256 L420 228 L426 228 L452 256 L426 284 L420 284 Z"/>
+  </g>
+</svg>
